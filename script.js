@@ -42,9 +42,8 @@ const CONFIG = {
   favorite: [
     "Baby love,",
     "Before this year ends, i just wanna thank you for all the memories we made this year. sobra akong nag enjoy sa lahat ng memories na ginawa natin. away, gala, spg moments, tulog, sweet moments, etc. lahat yan special for me kasi ikaw yung kasama ko.",
-    "Thank you sa patience mo sa’kin, kapag iniinis kita tsaka kapag sobrang kulit ko. thank you sa lahat ng efforts mo, love. super na-appreciate ko lahat. nakita ko yung changes mo na ",
-    "At thank you sa little efforts mo. Napapansin ko ’yun, love, kahit hindi ko laging nasasabi.",
-    "You’re my favorite person. Always."
+    "Thank you sa patience mo sa’kin, kapag iniinis kita tsaka kapag sobrang kulit ko. thank you sa lahat ng efforts mo, love. super na-appreciate ko lahat.",
+    "You’re my favorite person. always."
   ],
 
   closing: [
