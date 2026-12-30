@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#5421A8">
+  <title>Our Love Wrapped 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <noscript><p style="padding:24px">Baby, i-enable mo muna ang JavaScript para mabuksan ’to.</p></noscript>
+
+  <header class="topbar">
+    <div class="progress" id="progress" aria-label="Progress"></div>
+    <div class="topbar-actions">
+      <button class="share-icon" id="shareSlide" type="button" aria-label="Share or download this slide" title="Share or download this slide">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="18" cy="5" r="3"></circle>
+          <circle cx="6" cy="12" r="3"></circle>
+          <circle cx="18" cy="19" r="3"></circle>
+          <path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"></path>
+        </svg>
+      </button>
+      <button class="music" id="music" type="button" aria-pressed="false">
+        <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span id="musicLabel">Play music</span>
+      </button>
+    </div>
+    <div class="share-feedback" id="shareFeedback" hidden>
+      <p class="share-status" id="shareStatus" aria-live="polite"></p>
+      <button class="share-again" id="shareAgain" type="button" hidden>Share picture</button>
+      <a class="share-download" id="shareDownload" hidden>Download picture</a>
+    </div>
+  </header>
+
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+
+  <main id="deck">
+
+    <!-- 1. Opening -->
+    <section class="slide s-open" aria-label="Opening">
+      <div class="wrap center">
+        <h1 class="mega reveal"><span>OUR LOVE</span><span class="outline">WRAPPED</span><span>2026</span></h1>
+        <p class="lead reveal">A little recap of our year together.</p>
+        <button class="btn big reveal" type="button" data-next data-no-export>Let’s unwrap our year</button>
+      </div>
+    </section>
+
+    <!-- 2. Welcome -->
+    <section class="slide s-welcome" aria-label="Welcome">
+      <div class="wrap split">
+        <h2 class="title reveal">Hi, baby love.</h2>
+        <div class="card reveal" data-text="welcome"></div>
+      </div>
+    </section>
+
+    <!-- 3. Numbers -->
+    <section class="slide s-numbers" aria-label="Our year in numbers">
+      <div class="wrap">
+        <h2 class="title reveal">Our year in numbers</h2>
+        <div class="stats">
+          <article class="stat hero-stat reveal">
+            <p class="num"><b data-count="12">0</b><small>/12</small></p>
+            <p>months na nagkita kami.</p>
+            <ol class="months" id="months" aria-label="Nagkita kami sa lahat ng 12 buwan"></ol>
+          </article>
+          <article class="stat reveal">
+            <p class="num word">March</p>
+            <p>Nagkita tayo nito pero wala tayong picture haha (pumunta ako sa bahay niyo)</p>
+          </article>
+          <article class="stat reveal">
+            <p class="num infinity">∞</p>
+            <p>things to talk about.</p>
+          </article>
+          <article class="stat reveal">
+            <p class="num"><b data-count="1">0</b></p>
+            <p>One year memories with u (sana mag enjoy ikaw)</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Moments -->
+    <section class="slide s-moments" aria-label="Our favorite moments">
+      <div class="wrap">
+        <h2 class="title reveal">Our favorite moments</h2>
+        <p class="lead reveal">Tap a photo para lumaki, baby.</p>
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+
+    <!-- 5. Baking date -->
+    <section class="slide s-baking" aria-label="Our special baking date">
+      <div class="wrap split">
+        <figure class="polaroid tilt-l reveal" id="bakingPhoto"></figure>
+        <div>
+          <h2 class="title reveal">Our baking date at IDIM</h2>
+          <div class="card reveal">
+            <h3>Why?</h3>
+            <div data-text="baking"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Anniversary -->
+    <section class="slide s-anniv" aria-label="Our anniversary">
+      <div class="wrap split">
+        <div class="date reveal" aria-label="September 30">
+          <span>September</span>
+          <b>30</b>
+        </div>
+        <div>
+          <h2 class="title reveal">ANNIVERSARY</h2>
+          <div class="card reveal" data-text="anniversary"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Top 3 -->
+    <section class="slide s-top-three" aria-label="Top 3 of the year">
+      <div class="wrap">
+        <h2 class="title reveal">Top 3 of the year</h2>
+        <p class="lead reveal">Our top three favorite moments this year.</p>
+        <div class="gallery" id="topThree"></div>
+      </div>
+    </section>
+
+    <!-- 8. Favorite person -->
+    <section class="slide s-person" aria-label="My favorite dragon">
+      <div class="wrap narrow">
+        <h2 class="title reveal">My favorite dragon</h2>
+        <div class="card letter reveal" data-text="favorite"></div>
+      </div>
+    </section>
+
+    <!-- 9. 2027 -->
+    <section class="slide s-next" aria-label="Looking forward to 2027">
+      <div class="wrap">
+        <h2 class="title reveal">Looking forward to 2027</h2>
+        <p class="lead reveal">Ito ’yung mga gusto ko pang gawin kasama ka.</p>
+        <ul class="plans">
+          <li class="reveal"><span aria-hidden="true">01</span><h3>Watch ng Concert</h3><p>kahit sino i-watch natin, basta makanood tayo</p></li>
+          <li class="reveal"><span aria-hidden="true">02</span><h3>Random gala</h3><p>mga spontaneous gala hahaha</p></li>
+          <li class="reveal"><span aria-hidden="true">03</span><h3>roller skate/ice skate</h3><p>roller skate sa  cubao & moa for ice skate</p></li>
+          <li class="reveal"><span aria-hidden="true">04</span><h3>Photobooth</h3><p>photobooth na baby every month plsss</p></li>
+          <li class="reveal"><span aria-hidden="true">05</span><h3>More memories (spg hahaha)</h3><p>joke lang spg syempre. para rin maraming pictures</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 10. Final -->
+    <section class="slide s-end" aria-label="That’s a wrap">
+      <div class="wrap center">
+        <h2 class="mega end reveal">That’s a wrap, baby!</h2>
+        <div class="card reveal" data-text="closing"></div>
+        <button class="btn big reveal" type="button" id="replay" data-no-export>Replay</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button type="button" class="lb-close" id="lbClose" aria-label="Close">✕</button>
+    <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+    <div class="lb-nav">
+      <button type="button" class="btn ghost" id="lbPrev">Previous photo</button>
+      <button type="button" class="btn" id="lbNext">Next photo</button>
+    </div>
+  </div>
+
+  <audio id="audio" loop preload="none"></audio>
+  <script src="assets/html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
