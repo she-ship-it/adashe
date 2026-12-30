@@ -28,11 +28,6 @@ img{display:block;max-width:100%}
 }
 .slide.past{transform:translateX(-60px)}
 .slide.active{visibility:visible;opacity:1;transform:none;transition-delay:0s}
-/* grain texture */
-.slide::before{
-  content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;mix-blend-mode:overlay;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
 .s-open{background:radial-gradient(circle at 85% 12%,var(--orange),transparent 45%),radial-gradient(circle at 10% 90%,var(--pink),transparent 50%),var(--plum)}
 .s-welcome{background:linear-gradient(160deg,var(--violet),var(--plum) 75%)}
 .s-numbers{background:radial-gradient(circle at 100% 100%,var(--pink),transparent 55%),var(--plum)}
