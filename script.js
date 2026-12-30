@@ -206,7 +206,7 @@ async function createSlideImage(slide, slideIndex) {
   }
 
   const width = Math.max(1, slide.clientWidth);
-  const scale = Math.min(3, Math.max(1, 1080 / width));
+  const scale = Math.min(2, Math.max(1, 1080 / width));
   const height = Math.max(slide.scrollHeight, window.innerHeight);
   const canvas = await html2canvas(slide, {
     backgroundColor: null,
@@ -307,7 +307,16 @@ shareSlideButton.onclick = async () => {
     shareDownload.download = preparedShareFile.name;
     shareDownload.hidden = false;
 
-    if (navigator.share && navigator.canShare && navigator.canShare({ files: [preparedShareFile] })) {
+    let canShareImage = false;
+    if (navigator.share && navigator.canShare) {
+      try {
+        canShareImage = navigator.canShare({ files: [preparedShareFile] });
+      } catch (error) {
+        console.warn("File sharing is unavailable; using the download option.", error);
+      }
+    }
+
+    if (canShareImage) {
       shareStatus.textContent = "Opening share options…";
       try {
         await navigator.share({ files: [preparedShareFile], title: "Our Love Wrapped 2026" });
@@ -328,7 +337,8 @@ shareSlideButton.onclick = async () => {
   } catch (error) {
     if (generation !== shareGeneration) return;
     console.error("Could not create this Wrapped slide image.", error);
-    shareStatus.textContent = "Couldn't create the picture. Try again in a browser that supports canvas image export.";
+    const detail = error instanceof Error ? error.message : String(error);
+    shareStatus.textContent = `Couldn't create the picture: ${detail}`;
   } finally {
     if (generation === shareGeneration) shareSlideButton.disabled = false;
   }
