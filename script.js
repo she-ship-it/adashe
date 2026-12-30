@@ -218,6 +218,10 @@ async function createSlideImage(slide, slideIndex) {
     scrollX: 0,
     scrollY: 0,
     onclone: clonedDocument => {
+      const exportStyle = clonedDocument.createElement("style");
+      exportStyle.textContent = ".slide::before { display: none !important; }";
+      clonedDocument.head.append(exportStyle);
+      
       const clonedSlides = clonedDocument.querySelectorAll(".slide");
       clonedSlides.forEach((clonedSlide, index) => {
         const active = index === slideIndex;
