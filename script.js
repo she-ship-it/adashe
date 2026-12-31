@@ -28,8 +28,8 @@ const CONFIG = {
 
   baking: [
     "Baby, sa lahat ng dates natin ngayong taon, para sa akin ito yung pinaka special",
-    "Ngayong taon, ito yung pinaka gusto kong date natin. lahat naman gusto at nag eenjoy ako, kasi ikaw yung kasama ko. pero baby, ito yung pinaka enjoy ako.",
-    "Sobra akong nag enjoy baby nung nag bake tayo, kasi kakaibang experience siya sa ating dalawa. tsaka yung feeling na umuwi tayo nang madaling-araw nang hindi tayo nag-aalala sa oras."
+    "Ito yung pinaka gusto kong date natin. lahat naman gusto ko at nag eenjoy ako, kasi ikaw yung kasama ko. pero baby, ito yung pinaka iba sa lahat.",
+    "Sobra akong nag enjoy noong nag bake tayo, kasi kakaibang experience siya sa ating dalawa. tsaka yung feeling na umuwi tayo nang madaling-araw nang hindi tayo nag-aalala sa oras."
   ],
 
   anniversary: [
